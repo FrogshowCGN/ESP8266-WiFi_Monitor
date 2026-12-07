@@ -5913,9 +5913,9 @@ extern uint32_t millis_at_ntp_sync;
 //                        Taste r nur in Trafficmonitor entfernt;
 //                        FrameTrap-Hinweis gekuerzt; Dateilisten und
 //                        Schutzliste auf 32 Eintraege erweitert.)
-#define FIRMWARE_VERSION "261115d"
+#define FIRMWARE_VERSION "261207a"
 #ifndef FIRMWARE_BUILD_DATE
-#define FIRMWARE_BUILD_DATE "2026-11-15 20:06:03 MEZ"
+#define FIRMWARE_BUILD_DATE "2026-12-07 12:55:26 CET"
 #endif
 
 // Vom GitHub-Build-Workflow aus dem tatsaechlichen Linker-Output und der
